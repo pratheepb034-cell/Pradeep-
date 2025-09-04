@@ -1,0 +1,130 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content=" width=device-width, 
+initial-scale=1"/>
+<title>My First HTML Page</title><!..Internal CSS (quick styling)·.)<stule>
+body f font-family. system-ut, Arial, sans-serif;
+margin: 2rem; Line-height:1.6;3
+header, nav, main, aside, footer [ padding.
+1rem; border-radius: 12px; border: 1px solid #ddd;margin-bottom; 1rem,?
+nav a f margin-right:.75rem; text-decoration.:
+nonei3
+.btn [ padding:.5rem.9remi border: Ipx solid
+#888; border-radius: 8pxi cursor': pointer; background.
+#f5f565;子
+table [ border-collapse: collapse, width:100%;3th, td f border: 1px solid #ccoi padding:.5remi
+text-align: left;?
+img [ max-width: 100%; height: auto;了
+code [ background: #F24262; padding:.1rem.3remi
+border-radius: 4pxi3
+</stuyle>
+<!.. Cxternal CSS examole
+<!· <link rel="stylesheet" href="stules.css"/>…>
+</head>
+<body)
+<!.. Semantic header/navigation …>
+<header>
+sh1>Welcome to My Page</h1>
+(p>This is a simple HTML5 layout.</p2
+</header>
+<nav>
+<a href="#about">About</a><a href="#List">List</a>sa href="#table">Table</a><a href="#form">Form</a></nav>
+<main>
+<!·· Text content …)<section id="about"><h2>About</h2>
+(p>HTML defines the sem>structure(/em) of a
+web page using elements like
+<code>&ltih1&qt;</code>, ccode>&ltip&gti</
+code>, ccode>&ltia&gti</oode>, and more.(/p>
+(p>Here's a link; sa href="https://example.com
+target="_blank" rel=noopener"SVisit Example(/
+a2</p>
+<figure>
+<img src="https://via.placeholder.com
+/800*300" alt='Sample placeholder bamner'
+<figcaption>A responsive image with a caption.</
+figcaption>
+(/figure>
+</section>
+<1..Lists-…>
+(section id="List"><h2>Lists</h2><h3>Unordered</h3>cul>
+<Li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+<h3>Ordered</h3>
+<ol>
+<li>Plan</li><li>Design(/li><li>Build</li></ol>
+</section>
+<1.. Table.>
+<section id="table"><h2>Table</h2><table>
+<thead)
+<tr><th>Topic</th><th>Status</
+th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td>HTML</td><td)
+td><td>Structure</td></tr>
+<tr><td>CSS</td><td>
+td><td>Styling(/td></tr>
+<tr><td>JS</td><td>
+td><td>Behavior</td></tr>
+</tbody>
+</table>
+</section>
+<1.. Form…>
+<section id="Form">
+<h2>Form</h2>
+<form onsubmit="handleSubmit(event)">
+<label>
+Name.
+cinput type="text" name="name" required />
+</label>
+<br /><br />
+<label
+Email:
+<input type="email" name="email" required /)
+</label>
+<br /><br />
+<label>
+Favorite Topic.
+<select name="topio">
+coption>HTMLC/option>
+Koption>CSS</option>
+<option>JavaScript</option>
+</select>
+</label>
+</label>
+<br /><br />
+<button class="btn" type="submit">Submit</
+button>
+</form>
+(pid="msg” aria-live=“polite"></p>
+</section>
+</main>
+<!.. Sidebar>
+(aside>
+<h3>Tip</h3>
+<p2Use the scode>&ltimain&gt;</
+code>, scode>&Lt iheader&gti;</code>, 
+<code>&ltinav&gt;</code>,Ccode>&ltisection&qti</
+code>, <code>&ltiarticle&gt;</
+code>, scode>&Ltiaside&gti</code>, and
+<code>&ltifooter&gt;</code> tags for semantic
+structure.</p>
+</aside>
+<footer>
+Ssmall>&copy; 2025 My Ste:/small>
+</footer>
+<!·· JavaSoript·…)
+<script>
+function handleSubmit(e)f
+e.preventDefault();
+const data = new FormData(e.target);const name = data.get('name );
+document.getElementByld('msg').textContent =
+Thanks, $namef! Form submitted.;e.target.reset();
+子
+</script>
+</bodu>
+</html>
